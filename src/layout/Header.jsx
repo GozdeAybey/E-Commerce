@@ -39,7 +39,7 @@ export default function Header() {
   return (
     <header className="flex flex-col">
       <div className="hidden bg-dark text-white lg:flex">
-        <div className="flex w-full items-center justify-between px-9 py-4 text-sm font-bold tracking-[0.2px]">
+        <div className="flex w-full items-center justify-between px-9 py-4 text-h6">
           <div className="flex items-center gap-6">
             <a href="tel:+2255550118" className="flex items-center gap-1.5">
               <Phone size={16} />
@@ -73,7 +73,7 @@ export default function Header() {
 
       <div className="flex w-full items-center justify-between px-[10%] py-6 lg:px-9">
         <div className="flex items-center lg:gap-[120px]">
-          <Link to="/" className="text-2xl font-bold tracking-[0.1px] text-dark">
+          <Link to="/" className="text-h3 text-dark">
             Bandage
           </Link>
 
@@ -99,7 +99,7 @@ export default function Header() {
         <div className="flex items-center gap-5 text-dark lg:gap-8 lg:text-primary">
           <Link
             to="/login"
-            className="hidden items-center gap-1.5 text-sm font-bold tracking-[0.2px] lg:flex"
+            className="hidden items-center gap-1.5 text-h6 lg:flex"
           >
             <User size={16} />
             Login / Register
@@ -139,7 +139,7 @@ export default function Header() {
                 <Link
                   to={to}
                   onClick={() => setIsOpen(false)}
-                  className="text-3xl font-normal tracking-[0.2px] text-muted hover:text-primary"
+                  className="text-mobile-menu text-muted hover:text-primary"
                 >
                   {label}
                 </Link>

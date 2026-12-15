@@ -22,7 +22,7 @@ export default function Footer() {
     <footer className="flex flex-col">
       {/* Brand + sosyal medya */}
       <div className="flex flex-col bg-light-gray">
-        <div className="mx-auto flex w-full max-w-[1050px] flex-col gap-4 px-[10%] py-8 md:flex-row md:items-center md:justify-between md:border-b md:border-[#E6E6E6] md:px-0 md:py-10 lg:w-[88%]">
+        <div className="mx-auto flex w-full max-w-[1050px] flex-col gap-4 px-[10%] py-8 md:flex-row md:items-center md:justify-between md:border-b md:border-stroke md:px-0 md:py-10 lg:w-[88%]">
           <Link to="/" className="text-2xl font-bold tracking-[0.1px] text-dark">
             Bandage
           </Link>
@@ -42,13 +42,13 @@ export default function Footer() {
       <div className="mx-auto flex w-full max-w-[1050px] flex-col gap-8 px-[10%] py-12 md:flex-row md:flex-wrap md:gap-x-0 md:gap-y-10 md:px-0 md:py-12 lg:w-[88%] lg:flex-nowrap">
         {linkGroups.map(({ title, links }) => (
           <nav key={title} className="flex flex-col gap-5 md:w-1/4 lg:w-auto lg:flex-1">
-            <h5 className="text-base font-bold tracking-[0.1px] text-dark">{title}</h5>
+            <h5 className="text-h5 text-dark">{title}</h5>
             <ul className="flex flex-col gap-[10px]">
               {links.map((label, i) => (
                 <li key={`${label}-${i}`} className="flex">
                   <Link
                     to="/"
-                    className="text-sm font-bold tracking-[0.2px] text-muted hover:text-primary"
+                    className="text-link text-muted hover:text-primary"
                   >
                     {label}
                   </Link>
@@ -59,7 +59,7 @@ export default function Footer() {
         ))}
 
         <div className="flex flex-col gap-5 md:w-1/2 lg:w-auto lg:flex-[1.6]">
-          <h5 className="text-base font-bold tracking-[0.1px] text-dark">Get In Touch</h5>
+          <h5 className="text-h5 text-dark">Get In Touch</h5>
           <form
             onSubmit={(e) => e.preventDefault()}
             className="flex flex-col gap-1"
@@ -69,11 +69,11 @@ export default function Footer() {
                 type="email"
                 placeholder="Your Email"
                 aria-label="Your Email"
-                className="min-w-0 flex-1 rounded-l-[5px] border border-[#E6E6E6] bg-light-gray px-5 py-4 text-sm text-dark outline-none placeholder:text-muted focus:border-primary"
+                className="min-w-0 flex-1 rounded-l-[5px] border border-stroke bg-light-gray px-5 py-4 text-paragraph text-dark outline-none placeholder:text-muted focus:border-primary"
               />
               <button
                 type="submit"
-                className="flex items-center justify-center rounded-r-[5px] bg-primary px-5 text-sm text-white hover:opacity-90"
+                className="flex items-center justify-center rounded-r-[5px] bg-primary px-5 text-paragraph text-white hover:opacity-90"
               >
                 Subscribe
               </button>
@@ -87,7 +87,7 @@ export default function Footer() {
 
       {/* Copyright */}
       <div className="flex bg-light-gray">
-        <p className="mx-auto w-full max-w-[1050px] px-[10%] py-6 text-center text-sm font-bold tracking-[0.2px] text-muted md:px-0 md:text-left lg:w-[88%]">
+        <p className="mx-auto w-full max-w-[1050px] px-[10%] py-6 text-center text-link text-muted md:px-0 md:text-left lg:w-[88%]">
           Made With Love By Finland All Right Reserved
         </p>
       </div>
