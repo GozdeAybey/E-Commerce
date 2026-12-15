@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* ---------- Font ---------- */
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+
+  /* ---------- Renkler ---------- */
+  --color-primary: #23a6f0; /* mavi: butonlar, linkler, ikonlar */
+  --color-secondary: #23856d; /* yeşil: fiyat */
+  --color-alert: #e77c40; /* turuncu */
+  --color-danger: #e74040; /* kırmızı: Sale etiketi */
+  --color-dark: #252b42; /* başlıklar, lacivert zemin */
+  --color-muted: #737373; /* ikincil metin, linkler */
+  --color-disabled: #bdbdbd; /* eski fiyat, pasif metin */
+  --color-stroke: #e6e6e6; /* çizgi, input kenarlığı */
+  --color-light-gray: #fafafa; /* açık gri bölüm zemini */
+
+  /* ---------- Tipografi (Montserrat) ---------- */
+  /* text-h1: 58px bold */
+  --text-h1: 58px;
+  --text-h1--line-height: 80px;
+  --text-h1--font-weight: 700;
+  --text-h1--letter-spacing: 0.2px;
+
+  /* text-h2: 40px bold */
+  --text-h2: 40px;
+  --text-h2--line-height: 50px;
+  --text-h2--font-weight: 700;
+  --text-h2--letter-spacing: 0.2px;
+
+  /* text-h3: 24px bold */
+  --text-h3: 24px;
+  --text-h3--line-height: 32px;
+  --text-h3--font-weight: 700;
+  --text-h3--letter-spacing: 0.1px;
+
+  /* text-h4: 20px normal */
+  --text-h4: 20px;
+  --text-h4--line-height: 30px;
+  --text-h4--font-weight: 400;
+  --text-h4--letter-spacing: 0.2px;
+
+  /* text-h5: 16px bold */
+  --text-h5: 16px;
+  --text-h5--line-height: 24px;
+  --text-h5--font-weight: 700;
+  --text-h5--letter-spacing: 0.1px;
+
+  /* text-h6: 14px bold */
+  --text-h6: 14px;
+  --text-h6--line-height: 20px;
+  --text-h6--font-weight: 700;
+  --text-h6--letter-spacing: 0.2px;
+
+  /* text-btn: buton yazısı, 14px bold */
+  --text-btn: 14px;
+  --text-btn--line-height: 22px;
+  --text-btn--font-weight: 700;
+  --text-btn--letter-spacing: 0.2px;
+
+  /* text-mobile-menu: 30px normal */
+  --text-mobile-menu: 30px;
+  --text-mobile-menu--line-height: 45px;
+  --text-mobile-menu--font-weight: 400;
+  --text-mobile-menu--letter-spacing: 0.2px;
+
+  /* text-paragraph: 14px normal */
+  --text-paragraph: 14px;
+  --text-paragraph--line-height: 20px;
+  --text-paragraph--font-weight: 400;
+  --text-paragraph--letter-spacing: 0.2px;
+
+  /* text-list: 20px normal */
+  --text-list: 20px;
+  --text-list--line-height: 30px;
+  --text-list--font-weight: 400;
+  --text-list--letter-spacing: 0.2px;
+
+  /* text-link: 14px bold */
+  --text-link: 14px;
+  --text-link--line-height: 24px;
+  --text-link--font-weight: 700;
+  --text-link--letter-spacing: 0.2px;
+}
