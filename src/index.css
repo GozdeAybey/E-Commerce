@@ -14,6 +14,9 @@
   --color-disabled: #bdbdbd; /* eski fiyat, pasif metin */
   --color-stroke: #e6e6e6; /* çizgi, input kenarlığı */
   --color-light-gray: #fafafa; /* açık gri bölüm zemini */
+  --color-label-blue: #2a7cc7; /* hero üst etiketi (SUMMER 2020) */
+  --color-hero-start: #96e9fb; /* hero gradient başlangıç */
+  --color-hero-end: #abecd6; /* hero gradient bitiş */
 
   /* ---------- Tipografi (Montserrat) ---------- */
   /* text-h1: 58px bold */
