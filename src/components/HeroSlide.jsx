@@ -1,6 +1,14 @@
 import { Link } from 'react-router-dom'
 
-export default function HeroSlide({ label, title, description, buttonText, to, image }) {
+export default function HeroSlide({
+  label,
+  title,
+  description,
+  buttonText,
+  to,
+  image,
+  mobileImage,
+}){
   return (
     <div className="flex min-h-[640px] w-full flex-col overflow-hidden rounded-2xl bg-linear-to-r from-hero-start to-hero-end lg:h-[622px] lg:min-h-0 lg:flex-row">
       {/* Metin alanı */}
@@ -17,8 +25,14 @@ export default function HeroSlide({ label, title, description, buttonText, to, i
       </div>
 
       {/* Görsel alanı*/}
-      <div className="flex min-h-[260px] flex-1 items-end justify-center lg:min-h-0 lg:items-center">
-        {image && <img src={image} alt="" className="flex max-h-full object-contain" />}
+    {/* Mobil görsel */}
+    <div className="flex items-end lg:hidden">
+            {mobileImage && <img src={mobileImage} alt="" className="flex w-full" />}
+          </div>
+
+      {/* Desktop görsel */}
+      <div className="hidden flex-1 lg:flex">
+        {image && <img src={image} alt="" className="flex size-full object-cover object-right" />}
       </div>
     </div>
   )

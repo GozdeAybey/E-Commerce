@@ -17,7 +17,9 @@
   --color-label-blue: #2a7cc7; /* hero üst etiketi (SUMMER 2020) */
   --color-hero-start: #96e9fb; /* hero gradient başlangıç */
   --color-hero-end: #abecd6; /* hero gradient bitiş */
-
+  --color-editor-overlay: #318dc0; /* editör kartlarındaki mavi kutu (/77 ile kullanılır) */
+  --color-sky: #8ec2f2; /* blog etiketleri */
+  --color-star: #f3cd03; /* puan yıldızı */
   /* ---------- Tipografi (Montserrat) ---------- */
   /* text-h1: 58px bold */
   --text-h1: 58px;
