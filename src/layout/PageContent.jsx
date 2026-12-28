@@ -3,6 +3,7 @@ import Header from './Header'
 import Footer from './Footer'
 import HomePage from '../pages/HomePage'
 import ContactPage from '../pages/ContactPage'
+import ShopPage from '../pages/ShopPage'
 export default function PageContent() {
     return (
       <div className="flex min-h-screen flex-col font-sans">
@@ -11,6 +12,7 @@ export default function PageContent() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/shop" element={<ShopPage />} />
             {/* Diğer sayfalar buraya eklenecek */}
           </Routes>
         </main>
