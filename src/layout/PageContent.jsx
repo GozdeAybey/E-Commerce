@@ -14,7 +14,7 @@ export default function PageContent() {
             <Route path="/" element={<HomePage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/shop" element={<ShopPage />} />
-            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/about" element={<AboutPage />} />
             {/* Diğer sayfalar buraya eklenecek */}
           </Routes> 
         </main>

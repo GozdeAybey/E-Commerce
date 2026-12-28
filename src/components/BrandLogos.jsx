@@ -14,16 +14,25 @@ const logos = [
   { name: 'Reddit', src: reddit, size: 'w-[148px] lg:w-[77px]' },
 ]
 
-export default function BrandLogos() {
-  return (
-    <section className="flex justify-center py-20 lg:py-[90px]">
-      <ul className="flex w-[90%] max-w-[1050px] flex-col items-center gap-[50px] lg:flex-row lg:justify-between lg:gap-8 lg:px-[5%]">
-        {logos.map(({ name, src, size }) => (
-          <li key={name} className="flex">
-            <img src={src} alt={name} className={`flex h-auto ${size}`} />
-          </li>
-        ))}
-      </ul>
-    </section>
+export default function BrandLogos({ compact = false, bare = false }) {
+  const list = (
+    <ul className="flex w-[90%] max-w-[1050px] flex-col items-center gap-[50px] lg:flex-row lg:justify-between lg:gap-8 lg:px-[5%]">
+      {logos.map(({ name, src, size }) => (
+        <li key={name} className="flex">
+          <img src={src} alt={name} className={`flex h-auto ${size}`} />
+        </li>
+      ))}
+    </ul>
   )
+
+  if (bare) return list
+
+  return (
+    <section
+      className={`flex justify-center ${
+        compact ? 'bg-light-gray py-[60px] lg:py-[45px]' : 'py-20 lg:py-[90px]'
+      }`}
+    >
+      {list}
+    </section>)
 }

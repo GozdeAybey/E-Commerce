@@ -21,12 +21,12 @@ export default function AboutHero() {
           </Link>
         </div>
 
-        <picture>
+        <picture className="flex w-full lg:w-1/2 lg:flex-none lg:justify-end">
           <source media="(min-width: 1024px)" srcSet={heroDesktop} />
           <img
             src={heroMobile}
             alt=""
-            className="mt-[100px] flex w-full lg:mt-0 lg:w-1/2 lg:flex-none"
+            className="mt-[100px] flex w-full lg:mt-0"
           />
         </picture>
       </div>
