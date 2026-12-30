@@ -5,6 +5,7 @@ import HomePage from '../pages/HomePage'
 import ContactPage from '../pages/ContactPage'
 import ShopPage from '../pages/ShopPage'
 import AboutPage from '../pages/AboutPage'
+import TeamPage from '../pages/TeamPage'
 export default function PageContent() {
     return (
       <div className="flex min-h-screen flex-col font-sans">
@@ -15,6 +16,7 @@ export default function PageContent() {
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/shop" element={<ShopPage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/team" element={<TeamPage />} />
             {/* Diğer sayfalar buraya eklenecek */}
           </Routes> 
         </main>
