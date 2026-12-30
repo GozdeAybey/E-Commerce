@@ -1,7 +1,7 @@
 export default function AboutIntro() {
   return (
     <section className="flex justify-center py-[50px] lg:py-[55px]">
-      <div className="flex w-[85%] max-w-[981px] flex-col items-center gap-[60px] lg:flex-row lg:items-start lg:justify-between lg:gap-10">
+      <div className="flex w-[92%] max-w-[1152px] flex-col items-center gap-[60px] lg:flex-row lg:items-start lg:justify-between lg:gap-10">
         <div className="flex flex-col items-center gap-[25px] text-center lg:w-[400px] lg:flex-none lg:items-start lg:text-left">
           <h6 className="text-paragraph text-danger">Problems trying</h6>
           <h3 className="max-w-[300px] text-h3 text-dark lg:max-w-none">
