@@ -18,7 +18,7 @@ export default function PageContent() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/team" element={<TeamPage />} />
             {/* Diğer sayfalar buraya eklenecek */}
-          </Routes>
+          </Routes> 
         </main>
         <Footer />
       </div>
