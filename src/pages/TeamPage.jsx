@@ -12,8 +12,6 @@ import member7 from '../assets/team-member-7.jpg'
 import member8 from '../assets/team-member-8.jpg'
 import member9 from '../assets/team-member-9.jpg'
 
-// Ekip listesi: isim, görev ve fotoğraf buradan değiştirilir.
-// Gökhan'ın LinkedIn fotoğrafı ve ekip arkadaşlarının isimleri/fotoğrafları eklenince sadece bu dizi güncellenir.
 const team = [
   { name: 'Gökhan Özdemir', profession: 'Project Manager', image: member4 },
   { name: 'Gözde Aybey', profession: 'Full Stack Developer', image: member1 },
